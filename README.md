@@ -50,7 +50,7 @@ On the VAIO P, with the original user agent:
   in 0.3-2 s; what is slow is YouTube's JavaScript deciding when to send
   them. The assembly interpreter helps (first frame 170 s against 190-240 s
   with the C loop) but an interpreter is not a JIT, and upstream has none
-  for 32-bit x86. See [`AGENTS.md`](AGENTS.md).
+  for 32-bit x86.
 - Ordinary YouTube videos keep playing as before.
 
 ## Building
