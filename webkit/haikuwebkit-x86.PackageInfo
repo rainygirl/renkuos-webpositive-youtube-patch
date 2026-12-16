@@ -13,8 +13,8 @@ Since -5 the player's clock counts the audio frames it actually played instead o
 -21 adds Media Source Extensions (fragmented MP4 with H.264 and AAC, decoded through the Media Kit), HTTP Live Streaming for <video>, opening media off the main thread, canPlayType() answers per codec, and a fix for the crash on quitting during playback. haikuwebkit_x86_media is provided so that webpositive_hwvideo can require this build.
 
 -22 gives JavaScriptCore an assembly interpreter (LLInt) on 32-bit x86 in place of the portable C loop, about a quarter to a third faster; reuses a CSS filter's output while the filtered layer is unchanged, instead of blurring it again for every video frame; and stops Media Source playback before the Media Kit is torn down, which crashed WebPositive on quit."
-vendor			"rainygirl"
-packager		"rainygirl <rainygirl@gmail.com>"
+vendor			"RENKU"
+packager		"RENKU <renku@localhost>"
 copyrights	{
 	"1998-2024 Apple Inc., Google Inc., Sony, Samsung, Igalia, et al"
 }
